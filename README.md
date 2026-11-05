@@ -40,7 +40,7 @@
 
 <div align="center">
 
-https://github.com/user-attachments/assets/f35fbf7f-17f5-4c5c-b112-05cfcddd154d
+https://github.com/user-attachments/assets/065599be-9a27-40e9-90cc-c166f12780ca
 
 </div>
 
